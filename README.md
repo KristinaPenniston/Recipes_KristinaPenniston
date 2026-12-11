@@ -1,2 +1,2 @@
-# Recipes_KristinaPenniston
-CAIRIBU workshop
+# Repository for Recipes
+Favorite recipes for winter
